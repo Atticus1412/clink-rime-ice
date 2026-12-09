@@ -21,7 +21,7 @@
 3. 開啟 **Languages**，重新整理，在 **Community** 中選擇此倉庫的中文（`zh`）語言包並下載。
 4. 下載通過 Clink 的檔案大小與 SHA-256 驗證後，使用 **簡體中文／QWERTY 拼音**測試 `nihao`、`zhongwen` 等完整讀音。可切離鍵盤再返回，確認重新載入。
 
-**v0.2.0** 更新詞庫至 Rime-Ice `31ab2d1b4d0b12e94ec7346d9994998c4b02ff25`（2026-12-08），高於 v0.1.0 所用的 `da1fbe602e38f26db846fa10120ee64c2b0324c0`。如可連接 [`anti-ltd/clink-language-packs`](https://github.com/anti-ltd/clink-language-packs)，可照下方方式重建並驗證發佈檔。
+**v0.2.0** 更新詞庫至 Rime-Ice `31ab2d1b4d0b12e94ec7346d9994998c4b02ff25`（2026-12-08），高於 v0.1.0 所用的 `da1fbe602e38f26db846fa10120ee64c2b0324c0`。Release 另提供 `manifest.json` 與兩個詞典檔案；Clink 可透過 `releases/latest/download/manifest.json` 讀取索引。資產的精確大小和 SHA-256 記於 manifest 及 `source/RELEASE-RECEIPT.txt`。
 
 ## 重建與校驗
 
