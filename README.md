@@ -6,7 +6,7 @@
 
 ## 包含什麼
 
-- `Lexicons/zh.clex`：Clink CLEX v1 詞典，由雾凇 `cn_dicts/base.dict.yaml` 轉換。可讀輸出有 **542,039 個去重詞條**；原詞庫解析了 543,118 行。
+- `Lexicons/zh.clex`：Clink CLEX v1 詞典，由雾凇 `cn_dicts/base.dict.yaml` 轉換。可讀輸出有 **542,341 個去重詞條**；原詞庫解析了 543,424 行。
 - `Lexicons/zh.cime`：只有 **5 組完整拼音**的候選補充表：`nihao`、`pinyin`、`wusongpinyin`、`zhongguo`、`zhongwen`。每組最多 16 個候選，全部選自同一份來源詞庫。這不是完整的雾凇拼音輸入方案。
 - `source/zh-words.txt`、`source/zh-ime.tsv`：對應的可讀轉換資料。
 - `source/rime-ice/`：未改動的 `base.dict.yaml`、上游許可證及來源回執。
@@ -21,9 +21,7 @@
 3. 開啟 **Languages**，重新整理，在 **Community** 中選擇此倉庫的中文（`zh`）語言包並下載。
 4. 下載通過 Clink 的檔案大小與 SHA-256 驗證後，使用 **簡體中文／QWERTY 拼音**測試 `nihao`、`zhongwen` 等完整讀音。可切離鍵盤再返回，確認重新載入。
 
-[最新 Release](https://github.com/Atticus1412/clink-rime-ice/releases/latest) 同時提供由最終資產自動產生的 `manifest.json` 與兩個詞典檔案。Clink 透過 `releases/latest/download/manifest.json` 讀取索引。每個資產 URL 都指向同一倉庫、同一個 Release，並附精確位元組數與 SHA-256。Release 的原始碼封存包含本包的來源資料與腳本。
-
-官方操作說明：[社群倉庫](https://anti.ltd/docs/clink/reference/repositories)與[語言包](https://www.anti.ltd/docs/clink/languages)。
+**v0.2.0** 更新詞庫至 Rime-Ice `31ab2d1b4d0b12e94ec7346d9994998c4b02ff25`（2026-12-08），高於 v0.1.0 所用的 `da1fbe602e38f26db846fa10120ee64c2b0324c0`。如可連接 [`anti-ltd/clink-language-packs`](https://github.com/anti-ltd/clink-language-packs)，可照下方方式重建並驗證發佈檔。
 
 ## 重建與校驗
 
