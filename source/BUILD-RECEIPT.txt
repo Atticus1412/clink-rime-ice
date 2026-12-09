@@ -1,8 +1,8 @@
 Local Clink prototype build receipt
 source=source/rime-ice/cn_dicts/base.dict.yaml
-source_sha256=0418d5103d8e40c8fff4b686a873ad03e9836cd0419ecae0b7e1e2526312dba0
-source_rows_parsed=543118
-unique_words=542039
+source_sha256=6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc
+source_rows_parsed=543424
+unique_words=542341
 cime_readings_requested=nihao,pinyin,wusongpinyin,zhongguo,zhongwen
 cime_rows_emitted=5
 derived_assets_license=GPL-3.0-only (per Rime-Ice upstream)

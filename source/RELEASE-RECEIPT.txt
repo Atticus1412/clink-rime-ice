@@ -1,0 +1,12 @@
+release=v0.2.0
+rime_ice_commit=31ab2d1b4d0b12e94ec7346d9994998c4b02ff25
+rime_ice_base_sha256=6b5dc3b0663526166bb11a558876b857bc5e29a3e461dd6c31907715e9428edc
+clink_language_packs_commit=67871a08ab7aaa551a2831ad5c5838a2ebca8a92
+parsed_source_rows=543424
+unique_words_exported=542341
+cime_rows=5
+clink_pack_validation=passed
+zh--zh.cime_bytes=127
+zh--zh.cime_sha256=14efbd2e1fa4f8605e0ccb741f8a5655fd5fefe443e1ccbfc01ae3938bfc12a4
+zh--zh.clex_bytes=8944654
+zh--zh.clex_sha256=ad47267809395753259cbadf96c06fa3cbbcec579eeba416c7aae5678db9b3ad
